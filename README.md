@@ -7,7 +7,7 @@ Pengembang full-stack yang berbasis di Bogor, Indonesia. Saya membangun aplikasi
 - **Sedang dikembangkan:** [Lembar](https://github.com/Panz-08/Lembar-Komik-UI) - pembaca komik dan novel
 - **Baru dirilis:** [Sorcerer](https://github.com/Panz-08/sorcerer) - konverter berkas dan dokumen untuk terminal
 - **Fokus:** Pengembangan full-stack, rekayasa API, pengembangan permainan
-- **Sedang dipelajari:** Rust, Next.js, TypeScript, Godot
+- **Sedang dipelajari:** Rust, Next.js, TypeScript, Godot, Python
 - **Teknologi:** TypeScript, JavaScript, Node.js, Express, PHP, Python, Rust, React, Next.js, MySQL, PostgreSQL, Godot
 
 ## Aktivitas Kontribusi
