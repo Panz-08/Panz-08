@@ -6,6 +6,7 @@ Pengembang full-stack yang berbasis di Bogor, Indonesia. Saya membangun aplikasi
 
 - **Sedang dikembangkan:** [Lembar](https://github.com/Panz-08/Lembar-Komik-UI) - pembaca komik dan novel
 - **Baru dirilis:** [Sorcerer](https://github.com/Panz-08/sorcerer) - konverter berkas dan dokumen untuk terminal
+- **Perkakas terminal:** [wibu-cli](https://github.com/Panz-08/wibu-cli) - nonton anime, drama Jepang, dan tokusatsu lewat MPV; [netflow](https://github.com/Panz-08/netflow) - visualisasi lalu lintas jaringan
 - **Fokus:** Pengembangan full-stack, rekayasa API, pengembangan permainan
 - **Sedang dipelajari:** Rust, Next.js, TypeScript, Godot, Python
 - **Teknologi:** TypeScript, JavaScript, Node.js, Express, PHP, Python, Rust, React, Next.js, MySQL, PostgreSQL, Godot
@@ -23,6 +24,14 @@ Pengembang full-stack yang berbasis di Bogor, Indonesia. Saya membangun aplikasi
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Panz-08/Panz-08/main/profile-3d-contrib/profile-night-view.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Panz-08/Panz-08/main/profile-3d-contrib/profile-green.svg" />
     <img width="100%" src="https://raw.githubusercontent.com/Panz-08/Panz-08/main/profile-3d-contrib/profile-night-view.svg" alt="Kalender kontribusi 3D Panz-08" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Panz-08/Panz-08/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Panz-08/Panz-08/output/github-contribution-grid-snake.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/Panz-08/Panz-08/output/github-contribution-grid-snake.svg" alt="Ular kontribusi Panz-08" />
   </picture>
 </p>
 
